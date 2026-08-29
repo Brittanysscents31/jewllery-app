@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Gold Ring",
+    "price": "200",
+    "image": "https://example.com/ring.jpg"
+  },
+  {
+    "name": "Silver Necklace",
+    "price": "120",
+    "image": "https://example.com/necklace.jpg"
+  }
+]
